@@ -1,0 +1,64 @@
+{
+  "people": [
+    {
+      "name": "Ali",
+      "songs": [
+        "As It Was",
+        "Ashke",
+        "CONFESS",
+        "Haaray",
+        "Har Baar",
+        "Heat Waves",
+        "Hum",
+        "Low Life",
+        "Maand",
+        "Moray Saiyaan",
+        "Pasoori"
+      ]
+    },
+    {
+      "name": "Hamza",
+      "songs": [
+        "Ashke",
+        "Blinding Lights",
+        "Fatal Attraction",
+        "Haaray",
+        "Heat Waves",
+        "High On You",
+        "Kesariya",
+        "Low Life",
+        "Moray Saiyaan",
+        "O Yaara"
+      ]
+    },
+    {
+      "name": "Person D",
+      "songs": [
+        "As It Was",
+        "Ashke",
+        "Blinding Lights",
+        "CONFESS",
+        "Die For You",
+        "Fatal Attraction",
+        "Haaray",
+        "Har Baar",
+        "Heat Waves",
+        "High On You",
+        "Hum",
+        "Jhol",
+        "Kesariya",
+        "Low Life",
+        "Maand",
+        "Moray Saiyaan",
+        "O Yaara",
+        "Pasoori"
+      ]
+    },
+    {
+      "name": "Person D",
+      "songs": [
+        "Aarzu"
+      ]
+    }
+  ]
+}
